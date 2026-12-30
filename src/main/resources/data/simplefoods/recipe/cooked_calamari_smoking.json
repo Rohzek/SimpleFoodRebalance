@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "simplefoods:calamari"
+  },
+  "result": {
+    "id": "simplefoods:cooked_calamari"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

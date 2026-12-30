@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/apple"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "simplefoods:spoilage": 0.25
+      },
+      "model": "simplefoods:item/apple_stale"
+    },
+    {
+      "predicate": {
+        "simplefoods:spoilage": 0.75
+      },
+      "model": "simplefoods:item/apple_moldy"
+    }
+  ]
+}

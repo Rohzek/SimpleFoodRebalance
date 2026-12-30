@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "simplefoods:item/food/fresh/calamaricooked"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "simplefoods:spoilage": 0.25
+      },
+      "model": "simplefoods:item/cooked_calamari_stale"
+    },
+    {
+      "predicate": {
+        "simplefoods:spoilage": 0.75
+      },
+      "model": "simplefoods:item/cooked_calamari_moldy"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "food",
+  "pattern": [
+    "SSS",
+    "SMS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "simplefoods:salt"
+    },
+    "M": {
+      "item": "minecraft:cooked_porkchop"
+    }
+  },
+  "result": {
+    "id": "simplefoods:salted_pork",
+    "count": 1
+  }
+}

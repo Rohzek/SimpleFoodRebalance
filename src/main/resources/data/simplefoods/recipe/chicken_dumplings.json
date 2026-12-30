@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "minecraft:cooked_chicken"
+    },
+    {
+      "item": "simplefoods:flour"
+    }
+  ],
+  "result": {
+    "id": "simplefoods:chicken_dumplings",
+    "count": 1
+  }
+}

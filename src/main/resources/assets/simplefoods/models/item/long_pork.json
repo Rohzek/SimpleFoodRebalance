@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "simplefoods:item/food/fresh/longpork"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "simplefoods:spoilage": 0.25
+      },
+      "model": "simplefoods:item/long_pork_stale"
+    },
+    {
+      "predicate": {
+        "simplefoods:spoilage": 0.75
+      },
+      "model": "simplefoods:item/long_pork_moldy"
+    }
+  ]
+}

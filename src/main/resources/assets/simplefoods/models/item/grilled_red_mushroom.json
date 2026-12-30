@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "simplefoods:item/food/fresh/mushroomredgrilled"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "simplefoods:spoilage": 0.25
+      },
+      "model": "simplefoods:item/grilled_red_mushroom_stale"
+    },
+    {
+      "predicate": {
+        "simplefoods:spoilage": 0.75
+      },
+      "model": "simplefoods:item/grilled_red_mushroom_moldy"
+    }
+  ]
+}

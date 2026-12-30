@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "simplefoods:long_pork"
+  },
+  "result": {
+    "id": "simplefoods:cooked_long_pork"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "minecraft:egg"
+  },
+  "result": {
+    "id": "simplefoods:poached_egg"
+  },
+  "experience": 0.15,
+  "cookingtime": 100
+}
