@@ -1,0 +1,70 @@
+itemGroup.foodsTab=Simple Foods Rebalanced
+
+item.appleSP.name=Apple
+item.beefSP.name=Raw Beef
+item.beefCookedSP.name=Steak
+item.breadSP.name=Bread
+item.chickenSP.name=Raw Chicken
+item.chickenCookedSP.name=Cooked Chicken
+item.chorusFruitSP.name=Chorus Fruit
+item.clownFishSP.name=Clownfish
+item.cookieSP.name=Cookie
+item.fishSP.name=Cod
+item.fishCookedSP.name=Cooked Cod
+item.melonSliceSP.name=Slice of Melon
+item.muttonSP.name=Raw Mutton
+item.muttonCookedSP.name=Cooked Mutton
+item.porkSP.name=Raw Porkchop
+item.porkCookedSP.name=Cooked Porkchop
+item.potatoCookedSP.name=Baked Potato
+item.pumpkinPieSP.name=Pumpkin Pie
+item.rabbitSP.name=Raw Rabbit
+item.rabbitCookedSP.name=Cooked Rabbit
+item.salmonSP.name=Raw Salmon
+item.salmonCookedSP.name=Cooked Salmon
+
+item.andrMeatSP.name=Raw Andr Meat
+item.andrMeatCookedSP.name=Cooked Andr Meat
+item.calamariSP.name=Raw Calamari
+item.calamariCookedSP.name=Cooked Calamari
+item.carrotCookedSP.name=Steamed Carrot
+item.eggCookedSP.name=Poached Egg
+item.horseBeefSP.name=Raw Horse Beef
+item.horseBeefCookedSP.name=Cooked Horse Beef
+item.longPorkSP.name=Raw Long Pork
+item.longPorkCookedSP.name=Cooked Long Pork
+item.mushroomBrownGrilledSP.name=Grilled Brown Mushroom
+item.mushroomRedGrilledSP.name=Grilled Red Mushroom
+item.riceCookedSP.name=Cooked Rice
+item.sushiSP.name=Sushi (Fish)
+item.sushiClownfishSP.name=Sushi (Clownfish)
+item.sushiPufferfishSP.name=Sushi (Pufferfish)
+item.sushiSalmonSP.name=Sushi (Salmon)
+
+item.beetrootSP.name=Beetroot
+item.carrotSP.name=Carrot
+item.potatoSP.name=Potato
+
+item.beetRootSoupSP.name=Beetroot Soup
+item.mushroomStewSP.name=Mushroom Stew
+item.rabbitStewSP.name=Rabbit Stew
+item.beefStewSP.name=Beef Stew
+item.chickenDumplingsSP.name=Chicken and Dumplings   
+        
+item.andrMeatSaltedSP.name=Salted Andr Meat
+item.beefSaltedSP.name=Salted Steak
+item.chickenSaltedSP.name=Salted Chicken
+item.horseBeefSaltedSP.name=Salted Horse Beef
+item.longPorkSaltedSP.name=Salted Long Pork
+item.porkSaltedSP.name=Salted Porkchop
+item.muttonSaltedSP.name=Salted Mutton
+
+item.pumpkinBowlSP.name=Pumpkin Puree
+
+item.saltSP.name=Salt
+
+tile.melonSP.name=Melon
+tile.pumpkinSP.name=Pumpkin
+tile.pumpkinFaceSP.name=Unlit Jack o'Lantern
+tile.pumpkinFaceLitSP.name=Jack o'Lantern
+tile.saltOreSP.name=Salt Ore

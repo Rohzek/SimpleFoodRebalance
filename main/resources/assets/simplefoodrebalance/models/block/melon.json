@@ -1,7 +1,0 @@
-{
-    "parent": "block/cube_column",
-    "textures": {
-        "end": "simplefoodrebalance:blocks/melontop",
-        "side": "simplefoodrebalance:blocks/melonside"
-    }
-}

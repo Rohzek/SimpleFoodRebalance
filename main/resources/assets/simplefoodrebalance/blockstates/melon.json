@@ -1,6 +1,0 @@
-{
-    "variants": {
-        "normal": { "model": "simplefoodrebalance:melon" },
-		"inventory" : { "model" : "simplefoodrebalance:melon" }
-    }
-}

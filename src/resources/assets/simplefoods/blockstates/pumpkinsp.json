@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "facing=north": { "model": "simplefoods:pumpkinsp" },
+        "facing=south": { "model": "simplefoods:pumpkinsp", "y": 180 },
+        "facing=west":  { "model": "simplefoods:pumpkinsp", "y": 270 },
+        "facing=east":  { "model": "simplefoods:pumpkinsp", "y": 90 }
+    }
+}
